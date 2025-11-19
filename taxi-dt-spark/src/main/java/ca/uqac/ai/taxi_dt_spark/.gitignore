@@ -1,0 +1,35 @@
+# Fichiers et Dossiers de Configuration Eclipse (IDE-specific)
+#############################################################
+.classpath
+.project
+.settings/
+
+# Fichiers d'historique de Git (EGit)
+# C'est important si vous utilisez l'outil Team/Git dans Eclipse
+.metadata
+*.jil
+
+# Fichiers de Compilation Java
+#############################################################
+# Fichiers de classe compilés
+*.class
+
+# Dossiers de sortie classiques pour les builds Maven/Gradle/IDE
+/bin/
+/target/
+
+# Logs et sorties de tests
+*.log
+*.err
+*.out
+
+# Fichiers JAR compilés (incluant les 'with-dependencies.jar')
+# Ces fichiers sont volumineux et doivent être regénérés localement.
+*.jar
+*.war
+*.ear
+
+# Données de Fichiers volumineux ou de dépendances (si non gérés par Maven)
+# Si vous avez stocké votre dataset localement dans le projet, il doit être ignoré.
+# Exemple pour le projet KDD :
+# kddcup.data_10_percent.csv
